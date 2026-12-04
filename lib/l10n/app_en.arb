@@ -30,7 +30,7 @@
   "currencyLabel": "Currency",
   "languageLabel": "Language",
   "billingDay": "Default billing day",
-  "continue": "Continue",
+  "continueAction": "Continue",
   "setPin": "Set a PIN",
   "protectData": "Protect your data",
   "pinDescription": "Set a 4-digit PIN to keep student data safe. You can also use biometrics later.",
